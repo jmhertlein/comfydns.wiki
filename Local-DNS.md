@@ -1,5 +1,3 @@
-# Local DNS
-
 Local DNS is the primary feature of ComfyDNS.
 
 # Description
