@@ -20,8 +20,14 @@ ComfyDNS supplies a pre-configured docker container for a bind9 that will serve 
 
 Suggested docker run CLI:
 
+This supposes you run your CDNS server on 192.168.1.2.
+
 ```
-      CDNS_IP: 192.168.1.103
-      ZONE_NAME: hert
-      ALLOW_RECURSION_FOR_SUBNET: 192.168.0.0/16
+docker run -it --name comfydns-axfr \
+  -p 53:53/tcp \
+  -p 53:53/udp \
+  -e CDNS_IP=192.168.1.2 \
+  -e ZONE_NAME=myzone \
+  -e ALLOW_RECURSION_FOR_SUBNET=192.168.0.0/16 \
+  comfydns/comfydns-axfr:latest
 ```
