@@ -52,8 +52,6 @@ When you locate it, put the IP address of your ComfyDNS server in the FIRST slot
 
 ## ComfyDNS
 
-Go to http://your-comfydns-server-ip-here:8080/
-
-Using the passphrase you picked for COMFYDNS_UI_PASSPHRASE, create an account.
-
-You can now add domains and configure ad blocking.
+1. Go to http://your-comfydns-server-ip-here:8080/
+2. Using the passphrase you picked for COMFYDNS_UI_PASSPHRASE, create an account.
+3. You can now add domains and configure ad blocking.
