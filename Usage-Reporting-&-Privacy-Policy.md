@@ -12,7 +12,7 @@ Every hour, with an initial delay of a few minutes after first start, a POST req
 
 Server-side, this is stored in a database. Eventually it will be rolled up daily into just a Daily Active Users count, since that’s the main thing I’m interested in.
 
-You can opt out of usage reporting by setting USAGE_REPORTING_DISABLED=1.
+You can opt out of usage reporting by setting `USAGE_REPORTING_DISABLED=1`.
 
 # Privacy Policy
 
