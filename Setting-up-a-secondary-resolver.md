@@ -31,3 +31,9 @@ docker run -it --name comfydns-axfr \
   -e ALLOW_RECURSION_FOR_SUBNET=192.168.0.0/16 \
   comfydns/comfydns-axfr:latest
 ```
+
+# More than one zone or advanced setup
+
+Don't feel constrained by the `comfydns/comfydns-axfr` container. Feel free to pop out to your own BIND config if your usage is more advanced.
+
+This is the template `comfydns-axfr` uses, for reference: https://github.com/jmhertlein/comfydns/blob/master/deploy/axfr/named.conf.template
